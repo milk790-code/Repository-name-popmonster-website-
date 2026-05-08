@@ -14,10 +14,7 @@ There is **no source code, build system, or deployment configuration** in this r
 
 ## Likely purpose
 
-This appears to be a stub or staging/reference repo. The actual PopMonster website code and deployment pipeline live in sibling repositories under the `milk790-code` organization:
-
-- `milk790-code/popmonster-vip` — full static site source (HTML/CSS/JS), including 27 lowercase-named product pages and a Flask-based `social_distributor` backend
-- `milk790-code/popmonster-website-deployment` — GitHub Pages deployment pipeline that publishes a 33-page bundle to popmonster.vip
+This appears to be a stub or staging/reference repo. The actual PopMonster website code and deployment pipeline live in sibling repositories — see **Related Repos** below.
 
 If you've been asked to work on the PopMonster site, you almost certainly want one of those repos, not this one.
 
@@ -37,3 +34,15 @@ Because the repo is essentially empty, treat any non-trivial change request with
 ## Branch policy
 
 Current working branch: `claude/add-claude-documentation-68Wrh`. Do not push to `main` without explicit instruction — the repo is currently a clean snapshot and any code added should go through review.
+
+## Related Repos
+
+Part of the PopMonster ecosystem under `milk790-code`:
+
+| Repo | Role |
+|---|---|
+| **`Repository-name-popmonster-website-`** (this repo) | Placeholder / stub repo |
+| `popmonster-vip` | Static site source + `social_distributor` Flask backend |
+| `popmonster-website-deployment` | Deployment artifact (zip → GitHub Pages → popmonster.vip) |
+| `customer-project-portal` | Full-stack SaaS portal with AI search; also serves PopMonster site at `/` |
+| `popmonster-linebot` | LINE customer-service bot (Flask + OpenAI) |
